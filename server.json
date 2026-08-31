@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.omnitravel/travelmcp-directory",
+  "title": "travelMCP Directory",
+  "description": "Search MCP servers, agent skills and APIs for travel: hotel ID mapping, rates, rooms.",
+  "version": "1.0.0",
+  "websiteUrl": "https://omnitravel.ai",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://omnitravel.ai/mcp" }
+  ]
+}
